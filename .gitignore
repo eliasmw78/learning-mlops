@@ -228,3 +228,5 @@ models/
 mlflow.db
 mlruns/
 mlartifacts/
+
+downloaded-artifacts/
